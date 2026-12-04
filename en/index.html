@@ -130,11 +130,18 @@
         font-size: 1rem;
         color: #ccaacc;
     }
+    .text-content .cta-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
     .text-content .cta {
-        display: inline-block;
+        display: flex;
+        align-items: center;
+        justify-content: center;
         background-color: #fff;
         color: #552487;
-        padding: 1rem 1rem;
+        padding: 1rem;
         border-radius: 8px;
         border: none;
         font-size: 1.5rem;
@@ -144,12 +151,9 @@
         cursor: pointer;
         transition: #ff00ff 0.3s ease;
         /* transition: background-color 0.3s ease; */
-        align: center;
         box-sizing: border-box;
-        width: 48%;
-        aspect-ratio: 1/1;
-        height: auto;
-        margin: 0.5rem;
+        width: 100%;
+        aspect-ratio: 1 / 1;
     }
     .text-content .cta.pixelart {
         background-image: url('/images/Alley.png');
@@ -211,10 +215,12 @@
     <p class="subtitle">As stated previously, I like to do cool things. Here's some of said cool things:</p>
     <p>placeholder</p>
     <p>placeholder 2</p>
-    <a href="pixelart/" role="button" class="cta pixelart">Pixel Art</a>
-    <a href="painting/" role="button" class="cta painting">Painting</a>
-    <a href="3dmodeling/" role="button" class="cta modeling">3D Modeling</a>
-    <a href="builds/" role="button" class="cta builds">Builds</a>
+    <div class="cta-grid">
+      <a href="pixelart/" role="button" class="cta pixelart">Pixel Art</a>
+      <a href="painting/" role="button" class="cta painting">Painting</a>
+      <a href="3dmodeling/" role="button" class="cta modeling">3D Modeling</a>
+      <a href="builds/" role="button" class="cta builds">Builds</a>
+    </div>
     
   </section>
   <section class="text-content">
