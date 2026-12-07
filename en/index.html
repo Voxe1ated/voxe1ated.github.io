@@ -136,6 +136,7 @@
         gap: 1rem;
     }
     .text-content .cta {
+        text-shadow: 0 2px 4px rgba(0,0,0,0.3);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -188,6 +189,12 @@
     }
     .text-content .cta.gamebuilds {
         background-image: url('/images/sys%20horizon.jpg');
+        background-position: center 0;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .text-content .cta.playlist {
+        background-image: url('/images/cityscape%20dif.png');
         background-position: center 0;
         background-repeat: no-repeat;
         background-size: cover;
@@ -272,11 +279,28 @@
   </section>
     
   <section class="text-content">
+    <p class="title"><b>AI</b></p>
+    <p class="subtitle">I'm scared.</p>
+    <p>placeholder</p>
+    <p>placeholder 2</p>
+  </section>
+    
+  <section class="text-content">
     <p class="title"><b>CULINARY</b></p>
     <p class="subtitle">Who let me cook?</p>
     <p>placeholder</p>
     <p>placeholder 2</p>
+    <a href="recipes/" role="button" class="cta">Recipes</a>
   </section>
+
+  <section class="text-content">
+    <p class="title"><b>MUSIC</b></p>
+    <p class="subtitle">My playlist has a little bit of everything.</p>
+    <p>placeholder</p>
+    <p>placeholder 2</p>
+    <a href="https://open.spotify.com/playlist/05wtqiB63IMFuAWallJWPO" role="button" class="cta playlist">The Waffle House Special</a>
+  </section>
+    
 <!--
 ======================================================================
   JavaScript
